@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b6n0a3xi2eesx"]
+
+[ext_resource type="Texture2D" uid="uid://bfkus8cdw7s8x" path="res://loli/model/texturas/CABELLO.png" id="1_k38at"]
+
+[resource]
+resource_name = "Mia_Hair"
+albedo_texture = ExtResource("1_k38at")
+roughness = 0.5
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 1.5
+emission_operator = 1
+emission_texture = ExtResource("1_k38at")
+rim_enabled = true
+backlight_enabled = true
+backlight_texture = ExtResource("1_k38at")

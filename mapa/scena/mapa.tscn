@@ -1,0 +1,117 @@
+[gd_scene format=3 uid="uid://dp4oie6vhny2v"]
+
+[ext_resource type="PackedScene" uid="uid://bhotiq1ti6t11" path="res://loli/scena/node_3d.tscn" id="1_2xpik"]
+[ext_resource type="PackedScene" uid="uid://dvdpsni7xr441" path="res://loli/scena/jugador.tscn" id="2_dqfnq"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bx8n8"]
+albedo_color = Color(0.9079417, 0.9079417, 0.90794164, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_5h11f"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_dqfnq"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_fvcq8"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_mwbvh"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_xw23w"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_0luol"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_1ojh7"]
+
+[sub_resource type="Environment" id="Environment_5iqjx"]
+background_mode = 1
+background_color = Color(0.45840496, 0.45840508, 0.4584049, 1)
+background_intensity = 0.0
+tonemap_mode = 2
+glow_enabled = true
+glow_intensity = 0.5
+
+[node name="Node3D" type="Node3D" unique_id=1642706504]
+
+[node name="Node3D" type="Node3D" parent="." unique_id=402086780]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, -2.6273518, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Node3D" unique_id=1795046827]
+transform = Transform3D(0.06479812, 0, 0, 0, 2.5403, 0, 0, 0, 2.977708, -1.4622118, 1.1312976, 0)
+material_override = SubResource("StandardMaterial3D_bx8n8")
+mesh = SubResource("BoxMesh_5h11f")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Node3D/MeshInstance3D" unique_id=681758891]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Node3D/MeshInstance3D/StaticBody3D" unique_id=790297039]
+shape = SubResource("BoxShape3D_dqfnq")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="Node3D" unique_id=858862673]
+transform = Transform3D(0.06479812, 0, 0, 0, 2.5403, 0, 0, 0, 2.977708, 1.4494104, 1.1312976, 0)
+material_override = SubResource("StandardMaterial3D_bx8n8")
+mesh = SubResource("BoxMesh_5h11f")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Node3D/MeshInstance3D3" unique_id=1805272876]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Node3D/MeshInstance3D3/StaticBody3D" unique_id=2116384365]
+shape = SubResource("BoxShape3D_fvcq8")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="Node3D" unique_id=1229131209]
+transform = Transform3D(-2.8324156e-09, 0, 2.9777079, 0, 2.5403, 0, -0.06479812, 0, -1.3015975e-07, -0.01796472, 1.1312976, 1.4548323)
+material_override = SubResource("StandardMaterial3D_bx8n8")
+mesh = SubResource("BoxMesh_5h11f")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Node3D/MeshInstance3D4" unique_id=2011840690]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Node3D/MeshInstance3D4/StaticBody3D" unique_id=1211322094]
+shape = SubResource("BoxShape3D_mwbvh")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="Node3D" unique_id=10901269]
+transform = Transform3D(-2.8324156e-09, 0, 2.9777079, 0, 2.5403, 0, -0.06479812, 0, -1.3015975e-07, -0.01796472, 1.1312976, -1.4401205)
+material_override = SubResource("StandardMaterial3D_bx8n8")
+mesh = SubResource("BoxMesh_5h11f")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Node3D/MeshInstance3D5" unique_id=702380612]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Node3D/MeshInstance3D5/StaticBody3D" unique_id=735703884]
+shape = SubResource("BoxShape3D_xw23w")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="Node3D" unique_id=1427592122]
+transform = Transform3D(3, 0, 0, 0, 0.09, 0, 0, 0, 3, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_bx8n8")
+mesh = SubResource("BoxMesh_5h11f")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Node3D/MeshInstance3D2" unique_id=1336974297]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Node3D/MeshInstance3D2/StaticBody3D" unique_id=1807072798]
+shape = SubResource("BoxShape3D_0luol")
+
+[node name="MeshInstance3D6" type="MeshInstance3D" parent="Node3D" unique_id=1056731822]
+transform = Transform3D(3, 0, 0, 0, 0.09, 0, 0, 0, 3, 0, 2.3317094, 0)
+material_override = SubResource("StandardMaterial3D_bx8n8")
+mesh = SubResource("BoxMesh_5h11f")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="Node3D/MeshInstance3D6" unique_id=582669154]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Node3D/MeshInstance3D6/StaticBody3D" unique_id=1526336348]
+shape = SubResource("BoxShape3D_1ojh7")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1113483281]
+environment = SubResource("Environment_5iqjx")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=718819739]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.449437, 0.46981168, 0)
+light_intensity_lumens = 100.0
+shadow_enabled = true
+omni_range = 14.436169
+
+[node name="OmniLight3D2" type="OmniLight3D" parent="." unique_id=716329582]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.0210476, 0.46981168, 0)
+light_intensity_lumens = 100.0
+shadow_enabled = true
+omni_range = 14.436169
+
+[node name="Node3D2" parent="." unique_id=1370556950 instance=ExtResource("1_2xpik")]
+visible = false
+
+[node name="CharacterBody3D" parent="." unique_id=845545583 instance=ExtResource("2_dqfnq")]
+
+[editable path="CharacterBody3D"]
+[editable path="CharacterBody3D/loli"]

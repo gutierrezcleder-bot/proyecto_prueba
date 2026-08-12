@@ -1,0 +1,20 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://cpjsr4wchtdte"]
+
+[ext_resource type="Texture2D" uid="uid://cxfuo4dipo1of" path="res://loli/model/MI PERSONAJE_casaca 2.png" id="1_8hnqg"]
+[ext_resource type="Texture2D" uid="uid://c6r5tbn0c7ouu" path="res://loli/model/MI PERSONAJE_ChatGPT Image 29 jul 2026, 06_10_12 p.m.png" id="2_utnwu"]
+
+[resource]
+resource_name = "Material.006"
+cull_mode = 2
+albedo_texture = ExtResource("1_8hnqg")
+roughness = 0.9
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 2.0
+emission_operator = 1
+emission_texture = ExtResource("1_8hnqg")
+normal_scale = 0.5
+normal_texture = ExtResource("2_utnwu")
+rim_enabled = true
+rim = 0.5
+backlight_enabled = true
+backlight_texture = ExtResource("1_8hnqg")

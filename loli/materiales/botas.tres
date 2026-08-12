@@ -1,0 +1,16 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dkvkyiiherk7h"]
+
+[ext_resource type="Texture2D" uid="uid://c3cyfbaiv6pys" path="res://loli/model/MI PERSONAJE_elzapato 2.png" id="1_xfga2"]
+
+[resource]
+resource_name = "Material.005"
+albedo_texture = ExtResource("1_xfga2")
+roughness = 0.9
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 2.0
+emission_operator = 1
+emission_texture = ExtResource("1_xfga2")
+rim_enabled = true
+rim_tint = 1.0
+backlight_enabled = true
+backlight_texture = ExtResource("1_xfga2")

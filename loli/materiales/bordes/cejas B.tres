@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://d02nslxpp87ub"]
+
+[ext_resource type="Shader" uid="uid://oer3f77m0pnb" path="res://mapa.gdshader" id="1_o0add"]
+[ext_resource type="Texture2D" uid="uid://bk63c7ghmqc0e" path="res://loli/model/MI PERSONAJE_Image_2.png" id="2_4vht1"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_o0add")
+shader_parameter/outline_width = 0.00510000023496999
+shader_parameter/outline_texture = ExtResource("2_4vht1")
+shader_parameter/outline_tint = Color(0.78352344, 0.7835234, 0.7835234, 1)
+shader_parameter/brightness = 0.5
+shader_parameter/saturation = 1.0

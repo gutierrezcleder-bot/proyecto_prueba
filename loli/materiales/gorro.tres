@@ -1,0 +1,22 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://b18cxbqq5dgsg"]
+
+[ext_resource type="Texture2D" uid="uid://d312yrqyk1n6s" path="res://loli/model/MI PERSONAJE_casco 2.png" id="1_j2urq"]
+[ext_resource type="Texture2D" uid="uid://ciuucu5i1whjp" path="res://loli/model/MI PERSONAJE_casco rougnes.png" id="2_lg26s"]
+
+[resource]
+resource_name = "Material.003"
+cull_mode = 2
+albedo_texture = ExtResource("1_j2urq")
+metallic_texture = ExtResource("2_lg26s")
+metallic_texture_channel = 2
+roughness = 0.9
+roughness_texture = ExtResource("2_lg26s")
+roughness_texture_channel = 1
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 2.0
+emission_operator = 1
+emission_texture = ExtResource("1_j2urq")
+rim_enabled = true
+rim = 0.5
+backlight_enabled = true
+backlight_texture = ExtResource("1_j2urq")

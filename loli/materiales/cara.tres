@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://duprg37s4apyb"]
+
+[ext_resource type="Texture2D" uid="uid://gkhvkox72o31" path="res://loli/model/texturas/CARA.png" id="1_3i4jk"]
+
+[resource]
+resource_name = "cara"
+cull_mode = 2
+albedo_texture = ExtResource("1_3i4jk")
+roughness = 0.5
+emission = Color(1, 1, 1, 1)
+emission_intensity = 1.0
+emission_operator = 1
+emission_texture = ExtResource("1_3i4jk")
+rim_enabled = true
+rim_tint = 1.0
+backlight_enabled = true
+backlight_texture = ExtResource("1_3i4jk")

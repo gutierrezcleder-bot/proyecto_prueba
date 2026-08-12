@@ -1,0 +1,13 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://ny5vjruso6xo"]
+
+[ext_resource type="Shader" uid="uid://oer3f77m0pnb" path="res://mapa.gdshader" id="1_327ux"]
+[ext_resource type="Texture2D" uid="uid://bmbollr186gl8" path="res://loli/model/MI PERSONAJE_cuerrpo 2.png" id="2_xcxib"]
+
+[resource]
+render_priority = 0
+shader = ExtResource("1_327ux")
+shader_parameter/outline_width = 0.00510000023496999
+shader_parameter/outline_texture = ExtResource("2_xcxib")
+shader_parameter/outline_tint = Color(0.78352344, 0.7835234, 0.7835234, 1)
+shader_parameter/brightness = 0.5
+shader_parameter/saturation = 1.0

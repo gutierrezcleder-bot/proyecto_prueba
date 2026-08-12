@@ -1,0 +1,17 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://bclt65eqviqbj"]
+
+[ext_resource type="Texture2D" uid="uid://dshsixbufl8bs" path="res://loli/model/MI PERSONAJE_peluche 2.png" id="1_npjas"]
+
+[resource]
+resource_name = "Material.007"
+albedo_texture = ExtResource("1_npjas")
+roughness = 0.9
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 2.0
+emission_operator = 1
+emission_texture = ExtResource("1_npjas")
+rim_enabled = true
+rim = 0.5
+rim_tint = 1.0
+backlight_enabled = true
+backlight_texture = ExtResource("1_npjas")

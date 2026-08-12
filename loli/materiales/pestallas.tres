@@ -1,0 +1,15 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://p2mx3kgxbh0l"]
+
+[ext_resource type="Texture2D" uid="uid://bk63c7ghmqc0e" path="res://loli/model/MI PERSONAJE_Image_2.png" id="1_deivs"]
+[ext_resource type="Texture2D" uid="uid://p8e6baaus2cv" path="res://loli/model/MI PERSONAJE_cara.png" id="2_hocs0"]
+
+[resource]
+resource_name = "Material"
+albedo_texture = ExtResource("1_deivs")
+emission = Color(1, 1, 1, 1)
+emission_energy_multiplier = 3.0
+emission_intensity = 1.0
+emission_operator = 1
+emission_texture = ExtResource("2_hocs0")
+rim_enabled = true
+rim_tint = 1.0
