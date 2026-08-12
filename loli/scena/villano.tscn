@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://bh0ip7gcrw327"]
+
+[ext_resource type="Script" uid="uid://c8cgxh8gmx1oo" path="res://loli/codigo/villano.gd" id="1_jgi0g"]
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_yfdh8"]
+top_radius = 1.04
+bottom_radius = 0.695
+height = 2.971
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_jevb6"]
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_yfdh8"]
+radius = 2.5
+
+[node name="villano" type="CharacterBody3D" unique_id=41409072]
+script = ExtResource("1_jgi0g")
+danio = 30.0
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1130456477]
+mesh = SubResource("CylinderMesh_yfdh8")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=324861985]
+shape = SubResource("BoxShape3D_jevb6")
+
+[node name="Area3D" type="Area3D" parent="." unique_id=604964006]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Area3D" unique_id=1821213566]
+transform = Transform3D(1.844832, 0, 0, 0, 1, 0, 0, 0, 1.6600429, 0, 0, 0)
+shape = SubResource("SphereShape3D_yfdh8")
+
+[connection signal="body_entered" from="Area3D" to="." method="_on_area_3d_body_entered"]

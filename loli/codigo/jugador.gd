@@ -10,6 +10,7 @@ extends CharacterBody3D
 @onready var visibilidad: Node3D = $Visibilidad
 @onready var modelo: Node3D = $loli
 @onready var anim: AnimationPlayer = $loli/AnimationPlayer
+@onready var vida: Vida = $Vida
 
 var gravedad: float = ProjectSettings.get_setting("physics/3d/default_gravity")
 var rotacion_vertical := 0.0
@@ -40,6 +41,10 @@ func _unhandled_input(event):
 
 		visibilidad.rotation.x = rotacion_vertical
 
+
+
+func recibir_danio(cantidad: float) -> void:
+	print("El jugador recibió ", cantidad, " de daño")
 
 func _physics_process(delta):
 

@@ -2,6 +2,7 @@
 
 [ext_resource type="PackedScene" uid="uid://bhotiq1ti6t11" path="res://loli/scena/node_3d.tscn" id="1_2xpik"]
 [ext_resource type="PackedScene" uid="uid://dvdpsni7xr441" path="res://loli/scena/jugador.tscn" id="2_dqfnq"]
+[ext_resource type="PackedScene" uid="uid://bh0ip7gcrw327" path="res://loli/scena/villano.tscn" id="3_fvcq8"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bx8n8"]
 albedo_color = Color(0.9079417, 0.9079417, 0.90794164, 1)
@@ -112,6 +113,9 @@ omni_range = 14.436169
 visible = false
 
 [node name="CharacterBody3D" parent="." unique_id=845545583 instance=ExtResource("2_dqfnq")]
+
+[node name="villano" parent="." unique_id=41409072 instance=ExtResource("3_fvcq8")]
+transform = Transform3D(1, 0, 0, 0, 0.9425479, 0, 0, 0, 1, 3.8241224, -0.9168514, 2.784237)
 
 [editable path="CharacterBody3D"]
 [editable path="CharacterBody3D/loli"]
